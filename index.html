@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Āsana, Prāṇāyāma, Mudrā, Bandha: practice notes</title>
+<meta name="claude:search" content="Study notes on yoga practices: about 250 āsanas, prāṇāyāma breathing techniques, mudrās, bandhas and cleansing practices, each with short steps, breathing, benefits and cautions. A searchable single-page handbook with a contents list and personal note boxes, set in a plain book-like style.">
+<style>
+:root{--bg:#fbfaf7;--fg:#22211e;--muted:#6b675f;--line:#e3dfd6;--accent:#7a4b1d;--care:#9b3324;--box:#f3f0e9}
+@media (prefers-color-scheme:dark){:root{--bg:#171614;--fg:#e8e4dc;--muted:#a19b90;--line:#34312c;--accent:#d9a066;--care:#e0806f;--box:#211f1c}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Georgia,"Noto Serif","Times New Roman",serif}
+main{max-width:760px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 18px}
+.note{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding:2px 0 2px 12px;margin:0 0 22px}
+#q{width:100%;font:inherit;padding:9px 11px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);margin:4px 0 18px}
+nav ul{margin:0 0 28px;padding:0;list-style:none;columns:2;column-gap:28px;font-size:.95rem}
+nav li{break-inside:avoid;margin:2px 0}
+nav .part{font-weight:bold;color:var(--muted);font-size:.85rem;margin-top:8px}
+a{color:var(--accent)}
+h2{font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:46px 0 4px;border-top:1px solid var(--line);padding-top:16px}
+h3{font-size:1.3rem;margin:8px 0 6px}
+.intro{margin:0 0 10px}
+.caution{color:var(--care);margin:0 0 12px;font-size:.95rem}
+.rules{display:grid;grid-template-columns:7.5em 1fr;gap:4px 14px;margin:10px 0 6px;font-size:.95rem}
+.rules b{color:var(--muted);font-weight:normal}
+.p{padding:14px 0;border-bottom:1px solid var(--line)}
+.p:last-of-type{border-bottom:0}
+.p h4{margin:0 0 4px;font-size:1.08rem}
+.p h4 i{font-weight:normal;color:var(--muted)}
+.p ol{margin:4px 0 6px;padding-left:1.3em}
+.p ol li{margin:1px 0}
+.p .l{margin:2px 0;font-size:.95rem}
+.p .l b{font-weight:normal;color:var(--muted);display:inline-block;min-width:4.2em}
+.p .l.c{color:var(--care)}
+.p .l.c b{color:var(--care)}
+textarea{width:100%;min-height:110px;font:inherit;font-size:.95rem;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--box);color:var(--fg);margin:14px 0 0;resize:vertical}
+.hide{display:none}
+footer{margin-top:50px;font-size:.88rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:560px){nav ul{columns:1}.rules{grid-template-columns:6em 1fr}}
+@media print{#q,textarea,nav{display:none}.p{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<h1>Āsana, Prāṇāyāma, Mudrā, Bandha</h1>
+<p class="sub">Practice notes on the classic yoga manual by Swami Satyananda Saraswati (Bihar School of Yoga).</p>
+<p class="note">These are short study notes in my own words, not the book itself. For full instructions, illustrations and the theory, use the book. Learn from a qualified teacher where it says so, and see a doctor first if you have a health condition. Notes you type in the boxes are saved only in this browser.</p>
+<input id="q" type="search" placeholder="Search a practice, e.g. cobra, bhrāmarī, back pain" aria-label="Search practices">
+<nav><ul id="toc"></ul></nav>
+<div id="out"></div>
+<footer>Source: <i>Asana Pranayama Mudra Bandha</i>, Swami Satyananda Saraswati, Yoga Publications Trust, Munger, 4th revised edition 2008. The section on the chakras and subtle body is not covered here.</footer>
+</main>
+<script>
+var GUIDE = [];
+GUIDE.push({id:"asana-rules", part:"Āsana", group:"Āsana: before you start",
+ intro:"Āsanas are steady, comfortable postures. They prepare the body and mind for prāṇāyāma and meditation. The book sorts them into beginner, intermediate and advanced groups; start with the beginner group and move on only when it is easy.",
+ rules:[
+  ["When","Any time except after meals. Best: the two hours up to sunrise."],
+  ["Stomach","Empty: 3–4 hours after food. Empty the bowels and bladder first if possible."],
+  ["Order","Cleansing practices, then āsanas, then prāṇāyāma, then meditation."],
+  ["Counterpose","Follow a back bend with a forward bend and the other way round. Whatever you do on one side, do on the other."],
+  ["Breath","Through the nose, unless told otherwise. Each practice gives its breathing."],
+  ["Awareness","Keep the attention on the body and breath; this is what makes it yoga rather than exercise."],
+  ["Rest","Lie in śavāsana whenever tired, and always at the end."],
+  ["No strain","Never force. Stiff muscles loosen with weeks of regular practice."],
+  ["Place","Quiet, airy room, on a folded blanket or mat. Loose, light clothes."],
+  ["Pregnancy","Many poses help, but check with a midwife, doctor or teacher first. No upside-down poses in later pregnancy."],
+  ["Health","With fractures, acute infection, backache, ulcer, tuberculosis, heart problems, hernia, or after surgery, see a teacher or doctor before starting."]
+ ],
+ items:[]});
+// Each practice: [name, english, [steps], breath, benefits, cautions]
+// Written as short study notes in our own words; page refs are not given.
+
+GUIDE.push({id:"pawan1", part:"Āsana", group:"Pawanmuktāsana 1: joints (anti-rheumatic)",
+ intro:"Gentle loosening of every joint from toes to neck. Safe for most people, including those with arthritis, high blood pressure or heart trouble who cannot do vigorous exercise. Start in the base position: sit with legs out, hands on the floor just behind the hips, leaning back a little.",
+ items:[
+ ["Padāṅguli naman","toe bending",["Sit in the base position, feet slightly apart.","Bend only the toes back towards you, then forward; ankles stay still.","10 times."],"In as toes come back, out as they go forward.","Loosens the toes; part of the foot set that moves stale blood and lymph out of the legs.",""],
+ ["Gulpha naman","ankle bending",["Same position.","Flex both feet back towards the knees, then point them down to the floor.","10 times."],"In as feet come back, out as they point.","Stretches feet, ankles and calves; eases cramp and tired legs.",""],
+ ["Gulpha cakra","ankle rotation",["Legs apart, heels on the floor.","Circle the right foot 10 times each way, then the left.","Then both feet together, same way and then opposite ways."],"In on the upward half of the circle, out on the downward half.","Frees the ankles; helps circulation in the legs.",""],
+ ["Gulpha ghūrṇan","ankle crank",["Put the right foot on the left thigh.","Hold the ankle with one hand and the toes with the other.","Turn the foot with the hand 10 times each way; change legs."],"In on the upward half, out on the downward half.","Deeper ankle loosening, using the hand.",""],
+ ["Jānuphalak ākarṣaṇ","kneecap contraction",["Legs straight.","Tighten the thigh to pull the kneecap up, hold a few seconds, relax.","10 times each leg, or both together."],"In while tightening, out while relaxing.","Strengthens the muscle around the knee.",""],
+ ["Jānu naman","knee bending",["Hold under the right thigh and draw the knee to the chest.","Straighten the leg forward, heel just off the floor; bend again.","10 times each leg. Stage 2: both legs together."],"In while straightening, out while bending.","Strengthens the thigh muscles and knee ligaments.","Stage 2 is strenuous: avoid with weak abdominal muscles, back problems, high blood pressure or heart trouble."],
+ ["Jānu cakra","knee crank",["Hold under the right thigh, foot off the floor.","Circle the lower leg from the knee, straightening it at the top.","10 times each way, each leg."],"In going up, out coming down.","The knee carries the whole body and is easily injured; these movements keep it strong and supple.",""],
+ ["Ardha titalī āsana","half butterfly",["Right foot on the left thigh; right hand on the right knee, left hand holding the toes.","Gently move the knee up towards the chest, then down towards the floor.","Do not force. Change legs."],"In as the knee rises, out as it goes down.","Opens the hips and knees for cross-legged sitting. Worth doing morning and evening if sitting cross-legged is hard.",""],
+ ["Śroṇi cakra","hip rotation",["Same position as the half butterfly.","With the hand, draw the knee round in a big circle.","10 times each way, each leg."],"In on the upward half, out on the downward half.","Loosens the hip joint.",""],
+ ["Pūrṇa titalī āsana","full butterfly",["Soles of the feet together, heels close to the body.","Bounce the knees gently up and down, up to 30 times.","Stage 2: hands on the knees, press them gently down and let them spring back."],"Normal breathing.","Prepares the legs for lotus and other sitting poses; releases tight inner thighs; eases legs tired from standing.","Avoid with sciatica or problems at the base of the spine."],
+ ["Muṣṭikā bandhana","hand clenching",["Arms out at shoulder height, palms down.","Spread the fingers wide, then make a fist around the thumbs.","10 times."],"In as the hands open, out as they close.","Loosens the fingers and hands.",""],
+ ["Maṇibandha naman","wrist bending",["Arms out, palms open.","Bend the hands back as if pushing a wall, then down so the fingers point to the floor.","Elbows straight. 10 times."],"In bending back, out bending down.","Keeps the wrists supple.",""],
+ ["Maṇibandha cakra","wrist rotation",["Arm out, loose fist with the thumb inside.","Circle the fist from the wrist, arm still.","10 times each way, each hand; then both together."],"In on the upward half, out on the downward half.","Eases strain from writing and typing.",""],
+ ["Kehunī naman","elbow bending",["Arms forward, palms up.","Bend at the elbows to touch the fingers to the shoulders; straighten.","10 times. Repeat with the arms out to the sides."],"In straightening, out bending.","Loosens the elbows.",""],
+ ["Kehunī cakra","elbow rotation",["Right arm forward, supported under the upper arm by the left hand.","Circle the forearm from the elbow, fingers passing near the shoulder.","10 times each way, each arm."],"In going up, out coming down.","Loosens the elbows.",""],
+ ["Skandha cakra","shoulder rotation",["Fingers on the shoulders.","Draw big circles with the elbows, one arm then both.","10 times each way. Body stays still."],"In going up, out coming down.","Relieves strain from driving and desk work; helps stiff shoulders and neck.",""],
+ ["Grīvā sañcālana","neck movements",["Sit cross-legged, eyes closed.","Head forward and back; side to side (ear to shoulder); turn left and right; slow circles.","About 10 of each, without strain."],"Back: in. Forward: out. Breathe with each movement.","Releases tension that builds in the neck and shoulders, especially from desk work.","Not for the elderly, or with low or high blood pressure, dizziness or severe cervical spondylosis, without expert advice."]
+ ]});
+GUIDE.push({id:"pawan2", part:"Āsana", group:"Pawanmuktāsana 2: digestive / abdominal",
+ intro:"Works on the abdomen: digestion, constipation, gas, acidity, appetite, and the pelvic organs. Start lying on the back, legs straight, arms by the sides.",
+ caution:"Avoid this group with high blood pressure, serious heart conditions, sciatica, slipped disc, or soon after abdominal surgery.",
+ items:[
+ ["Padotthānāsana","raised legs",["Lie on the back.","Raise one straight leg, hold 3–5 seconds, lower it.","10 times each leg; later both legs together."],"In raising, hold in the pose, out lowering.","Strengthens the abdomen, lower back and pelvic floor.","Bend the other knee if the back is weak."],
+ ["Pāda cakrāsana","leg rotation",["Raise one straight leg a little off the floor.","Draw large circles, 10 each way, heel never touching down.","Later both legs together (harder)."],"In going up, out coming down.","Good for the hips; tones the abdomen and back.",""],
+ ["Pāda sañcālanāsana","cycling",["Raise one leg and pedal: knee to chest, straighten, lower forward, bend back.","10 forward, 10 backward each leg; then both legs alternately, then together."],"In straightening, out bending.","Good for hips and knees; strengthens the abdomen and lower back.",""],
+ ["Supta pawanmuktāsana","leg lock",["Bend the right knee to the chest and hold the shin.","Breathe in; breathing out, lift the head and bring the nose to the knee.","Hold briefly, lie back. 3 times each leg, then both legs."],"In lying down, out lifting the head.","Relieves wind and constipation; strengthens the lower back; massages the pelvic organs.",""],
+ ["Jhūlanā lurhakanāsana","rocking and rolling",["Hug both knees.","Roll from side to side 5–10 times.","Stage 2: rock forward and back along the spine, from squatting to lying."],"Out rolling away, in coming back.","Massages the back, hips and buttocks. Good first thing in the morning.","Not with serious back problems. Use a thick blanket."],
+ ["Supta udarākarṣaṇāsana","lying abdominal twist",["Knees bent, feet together on the floor, hands behind the head.","Breathing out, lower both knees to one side and turn the head the other way.","Breathe in coming back. Alternate sides."],"Out lowering, hold, in returning.","Stretches the abdomen; aids digestion; eases a stiff back from long sitting.",""],
+ ["Śava udarākarṣaṇāsana","universal spinal twist",["Arms out to the sides.","Right foot beside the left knee; take the right knee down to the left with the left hand.","Look along the right arm. Hold, then change sides."],"Out going into the twist; slow deep breaths in it.","Relieves tight lower back; tones the abdominal organs.","Stop if it hurts."],
+ ["Naukāsana","boat pose",["Lie on the back, breathe in and hold.","Lift legs, arms, head and trunk about 15 cm, balancing on the buttocks; tense the whole body.","Count to 5, breathe out and relax. 3–5 times."],"In before lifting; hold while up; out lying down.","Tones the whole body and removes lethargy; good before relaxation in śavāsana.",""]
+ ]});
+GUIDE.push({id:"pawan3", part:"Āsana", group:"Pawanmuktāsana 3: śakti bandha (energy blocks)",
+ intro:"Frees energy in the pelvis and spine. Useful for low vitality, a stiff back, menstrual problems and toning the pelvis after childbirth. See a therapist first if there is serious illness.",
+ items:[
+ ["Rajju karṣaṇāsana","pulling the rope",["Sit, legs straight.","Reach up with one hand as if grasping a rope, then pull it down firmly.","Alternate hands, 10 times each."],"In reaching up, out pulling down.","Loosens the shoulders; strengthens the chest and upper back.",""],
+ ["Gatyātmak meru vakrāsana","dynamic spinal twist",["Legs wide, arms out at shoulder height.","Twist and bring one hand to the opposite big toe, the other arm stretched behind.","Look at the back hand. Alternate sides."],"Out twisting, in returning.","Removes back stiffness.","Avoid with back problems."],
+ ["Cakkī calānāsana","churning the mill",["Legs wide, fingers interlocked, arms straight in front.","Move the hands in big horizontal circles, leaning forward and back.","5–10 each way."],"In leaning back, out going forward.","Tones the pelvis and abdomen; helps regulate menstruation; good after childbirth.","The book allows it in the first three months of pregnancy."],
+ ["Naukā sañcālanāsana","rowing the boat",["Sit, hands as if holding oars.","Lean forward with straight arms, then lean back pulling the hands to the shoulders, making circles.","Row forward, then in reverse."],"Out going forward, in leaning back.","Helps the pelvis and abdomen; women's health; constipation.",""],
+ ["Kāṣṭha takṣaṇāsana","chopping wood",["Squat, feet apart, hands clasped between the feet.","Raise the arms high behind the head, then swing them down as if splitting wood, breathing out with a 'Ha!'.","Up to 10 times."],"In raising, out swinging down.","Loosens the pelvis, shoulders and upper back; releases frustration.","Not with knee problems or sciatica."],
+ ["Namaskārāsana","salutation pose",["Squat wide, elbows inside the knees, palms together.","Breathe in, head back, press the knees apart with the elbows; hold.","Breathe out, arms forward, head down, knees in; hold."],"In palms at chest, out arms forward.","Works the hips, thighs, knees, shoulders and neck.","Not with knee problems or sciatica."],
+ ["Vāyu niṣkāsana","wind releasing pose",["Squat, hold the feet, elbows against the knees.","Breathe in, head back; hold.","Breathe out, straighten the legs and bring the head to the knees; hold."],"In squatting, out raised.","Stretches the whole spine and legs; massages the pelvis.","Not with knee problems, sciatica, very high blood pressure or hardened arteries."],
+ ["Kauvā calāsana","crow walking",["Squat with hands on the knees.","Walk forward in small steps, staying low.","Up to 50 steps, then rest."],"Normal.","Prepares the legs for sitting poses; helps circulation and constipation.","Not with knee, ankle or toe problems."],
+ ["Udarākarṣaṇāsana","abdominal stretch",["Squat with hands on the knees.","Breathing out, drop the right knee near the left foot and press the left knee across, twisting left.","Hold 3–5 seconds, return, change sides."],"Out into the twist, hold out, in returning.","Squeezes and stretches the abdomen; relieves constipation.","Not with knee problems or sciatica."]
+ ]});
+GUIDE.push({id:"eyes", part:"Āsana", group:"Eye exercises",
+ intro:"Relax and strengthen the eye muscles. Keep the head still and only move the eyes. Close the eyes and do palming between exercises.",
+ caution:"With serious eye disease (glaucoma, cataract, retinal detachment, inflammation) ask an eye doctor first.",
+ items:[
+ ["Palming","",["Rub the palms until warm.","Cup them over the closed eyes without pressing.","Feel the warmth and darkness; repeat a few times."],"Slow and natural.","Relaxes and refreshes tired eyes.",""],
+ ["Blinking","",["Blink quickly about 10 times, then close the eyes and relax.","Repeat a few times."],"Natural.","Moistens and rests the eyes; counters staring at screens.",""],
+ ["Sideways viewing","",["Sit, arms out to the sides, thumbs up just in view.","Without moving the head, look left thumb, centre, right thumb, centre.","10 times; rest."],"In at centre, out looking to the side.","Relaxes eyes strained by reading and close work.",""],
+ ["Front and sideways viewing","",["One thumb on the knee, the other out to the side.","Look from one thumb to the other, head still.","10 times each side."],"In at the side, out looking forward.","Coordinates the inner and outer eye muscles.",""],
+ ["Up and down viewing","",["Fists on the knees, thumbs up.","Raise one thumb slowly, following it with the eyes, then lower it.","10 times each thumb."],"In looking up, out looking down.","Balances the upper and lower eye muscles.",""],
+ ["Rotational viewing","",["Hold one thumb out in front.","Draw a big circle with the arm, eyes following the thumb.","10 each way, each arm."],"In on the upper half, out on the lower half.","Exercises all the eye muscles together.",""],
+ ["Preliminary nāsikāgra dṛṣṭi","nose-tip gazing, preparation",["Hold a thumb at arm's length, eyes on it.","Bring it slowly to the nose tip, keep looking; move it away again.","10 times. Then: look from the nose tip to a far point and back."],"In bringing it near, out moving it away.","Improves the eyes' focusing.",""]
+ ]});
+GUIDE.push({id:"relax", part:"Āsana", group:"Relaxation poses",
+ intro:"Use these to rest before, between and after other practices.",
+ items:[
+ ["Śavāsana","corpse pose",["Lie on the back, arms a little away from the body, palms up, feet apart.","Head in line with the spine; close the eyes.","Stay still and relax each part of the body; watch the natural breath."],"Natural, or count breaths down from 27 to 0.","Deep rest for body and mind. Use before sleep, after dynamic practice and whenever tired.",""],
+ ["Advāsana","reversed corpse pose",["Lie on the front, arms stretched past the head, palms down, forehead down.","Relax as in śavāsana."],"Natural.","Good for slipped disc, stiff neck and a stooped back.","Use a pillow under the chest if breathing feels restricted."],
+ ["Jyeṣṭikāsana","superior pose",["Lie on the front, forehead down.","Fingers interlocked behind the head, elbows on the floor.","Relax."],"Natural.","Helpful for stiff neck, upper back and cervical problems.",""],
+ ["Makarāsana","crocodile pose",["Lie on the front, chin in the palms, elbows on the floor.","Adjust the elbows until neither neck nor lower back strains.","Relax."],"Natural; or move the attention up the spine on the in-breath and down on the out-breath.","Very useful for slipped disc, sciatica and some lower back pain.","Stop if it causes pain, e.g. with a very curved lower back."],
+ ["Matsya krīḍāsana","flapping fish pose",["Lie on the front, hands under the head.","Bend one knee up beside the ribs; rest the head on the arm.","Relax, then change sides. Also a good sleeping position."],"Natural.","Helps digestion; relieves sciatic pain; can follow back bends.",""]
+ ]});
+GUIDE.push({id:"meditation", part:"Āsana", group:"Sitting (meditation) poses",
+ intro:"Poses for pranayama and meditation. The aim is to sit still, spine upright, for a long time without discomfort. Loosen the hips and knees first with Pawanmuktāsana 1. If the legs go numb, unfold them slowly and massage them.",
+ items:[
+ ["Sukhāsana","easy pose",["Sit cross-legged, each foot under the opposite thigh.","Hands on the knees; head, neck and back upright but relaxed; eyes closed."],"Natural.","The easiest sitting pose; fine for anyone who cannot manage the harder ones.",""],
+ ["Ardha padmāsana","half lotus",["One foot against the opposite inner thigh.","The other foot on top of the opposite thigh, heel near the abdomen."],"Natural.","A step towards full lotus, with similar but milder effects.","Not with sciatica or knee problems."],
+ ["Padmāsana","lotus",["Place each foot, sole up, on the opposite thigh, heels near the pubic bone.","Knees on the floor if possible; spine upright; hands on the knees."],"Natural.","Holds the body completely steady for long periods, which calms the mind.","Not with sciatica or weak or injured knees. Build flexibility first."],
+ ["Siddhāsana","accomplished pose (men)",["One heel pressed against the perineum.","The other foot on top, its toes tucked between calf and thigh; ankles stacked."],"Natural.","Draws energy up the spine and calms the nervous system; a classic pose for long meditation.","Not with sciatica or infection at the base of the spine."],
+ ["Siddha yoni āsana","accomplished pose (women)",["One heel against the perineum.","The other heel above it, pressing lightly at the pubic bone; toes tucked in."],"Natural.","As siddhāsana.","As siddhāsana."],
+ ["Svastikāsana","auspicious pose",["Like siddhāsana but the heels do not press the body.","Feet tucked between the opposite calf and thigh; knees on the floor."],"Natural.","A comfortable pose; good for varicose veins, tired legs and swollen ankles.","Not with sciatica or problems at the base of the spine."],
+ ["Dhyāna vīrāsana","hero's meditation pose",["Fold one leg under, heel by the opposite hip.","Bring the other leg over it, knee stacked on knee."],"Natural.","Easy to hold for a long time; a good alternative when other poses are hard.",""]
+ ]});
+GUIDE.push({id:"vajra", part:"Āsana", group:"Vajrāsana group (kneeling)",
+ intro:"Kneeling poses, all starting from vajrāsana. Vajrāsana is the one sitting pose that is good straight after a meal.",
+ caution:"Loosen the knees and ankles before holding these poses. Avoid vajrāsana with osteoarthritis of the knees, and in late pregnancy.",
+ items:[
+ ["Vajrāsana","thunderbolt pose",["Kneel with the knees together, big toes touching, heels apart.","Sit back between the heels; hands on the knees; spine straight.","Watch the breath at the nostrils."],"Natural.","Aids digestion (good after food); strengthens the pelvic muscles; helps piles. A steady pose for meditation.",""],
+ ["Ānanda madirāsana","intoxicating bliss pose",["Sit in vajrāsana, palms on the heels.","Eyes closed, attention at the eyebrow centre."],"Slow and deep, as if breathing through the eyebrow centre.","Calms the mind; used for concentration at the eyebrow centre.",""],
+ ["Padādhirāsana","breath balancing pose",["Sit in vajrāsana, hands (or fists) tucked into the opposite armpits.","Sit with the breath until both nostrils flow equally."],"Slow and deep.","Opens blocked nostrils before pranayama; balances the nervous system.",""],
+ ["Bhadrāsana","gracious pose",["From vajrāsana, spread the knees wide, toes still touching.","Sit on the floor between the feet; gaze at the nose tip."],"Slow, aware at the nose tip.","A meditation pose; same benefits as vajrāsana.",""],
+ ["Siṁhāsana","lion pose",["Knees wide, hands on the floor between them, fingers towards you.","Arms straight, back arched, head tilted back; gaze at the eyebrow centre."],"Natural.","Stretches the spine; a very stable base for the roaring lion.",""],
+ ["Siṁhagarjanāsana","roaring lion",["In lion pose, breathe in through the nose.","Open the mouth, stick the tongue out towards the chin and breathe out with a long 'aaa'.","Several rounds."],"In through the nose, out through the mouth with sound.","Good for the throat, ears, eyes and mouth; releases frustration and chest tension; helps stammering.",""],
+ ["Vīrāsana","hero's pose",["From vajrāsana, put one foot flat beside the other knee.","Elbow on the raised knee, chin in the hand; eyes closed. Change sides."],"Slow and deep.","Calms and focuses the mind; good for overthinking.","Some variations are not for weak or arthritic knees."],
+ ["Mārjāri-āsana","cat stretch",["On hands and knees, hands under shoulders, knees under hips.","Breathing in, lift the head and let the back sink; breathing out, round the back and drop the head.","5–10 rounds, slowly."],"About 5 seconds each way.","Frees the neck, shoulders and spine; eases menstrual cramps; safe in pregnancy (without strong abdominal pulling).",""],
+ ["Vyāghrāsana","tiger pose",["On hands and knees.","Stretch one leg back and up, bend it and look up; then swing the knee to the nose, back rounded.","5 times each leg."],"In stretching back, out bringing the knee in.","Loosens the back and hips; eases sciatica; tones the reproductive organs; good after childbirth.",""],
+ ["Śaśāṅkāsana","hare / moon pose",["In vajrāsana, raise the arms.","Breathing out, fold forward until hands and forehead rest on the floor.","Rest, then rise as you breathe in."],"Out folding forward; slow in the pose.","Stretches the back and eases pressure on the discs; calming; helps anger and anxiety.","Not with very high blood pressure, slipped disc or dizziness."],
+ ["Śaśāṅk bhujaṅgāsana","striking cobra",["From hands and knees, sit back into the hare pose with arms forward.","Slide the chest forward, close to the floor, and rise into cobra.","Go back the same way. 5–10 times."],"In moving forward, hold, out going back.","Flexes the spine both ways; tones the pelvic organs; good after childbirth.","As hare pose; also not with peptic ulcer, hernia or overactive thyroid without guidance."],
+ ["Naman praṇāmāsana","prostration pose",["Kneel, hold the calves.","Put the crown of the head on a folded blanket in front of the knees and raise the hips.","Hold 5–20 seconds; rest in hare pose."],"Out lowering the head; in raising the hips.","Prepares for the headstand; brings blood to the head.","Not with dizziness, a weak neck or high blood pressure. Cautions for upside-down poses apply."],
+ ["Aśva sañcālanāsana","equestrian pose",["From kneeling, step one foot forward.","Lunge forward, the back leg stretching out long; hands down beside the front foot.","Change sides."],"Out going into the lunge.","Stretches the lower back and hips; strengthens the legs; balances the nervous system.","Not with knee or ankle injury."],
+ ["Ardha uṣṭrāsana","half camel",["Stand on the knees, arms out.","Twist and reach one hand back to the opposite heel, the other arm forward and up.","Change sides."],"Out going into the twist.","A milder camel pose.","Not with severe back problems."],
+ ["Uṣṭrāsana","camel pose",["Stand on the knees.","Lean back and hold the heels one at a time.","Push the hips forward and let the head go back; hold, then come up slowly."],"Normal (the chest is already stretched).","Helps digestion and constipation; relieves backache and rounded shoulders.","Not with severe back problems without a teacher."],
+ ["Supta vajrāsana","sleeping thunderbolt",["From vajrāsana, lean back onto the elbows one at a time.","Rest the top of the head on the floor, back arched; hands on the thighs.","Come up the same way."],"Slow and deep.","Massages the abdomen; opens the chest; helps rounded shoulders.","Not with neck problems, sciatica, slipped disc, problems at the base of the spine, or knee trouble."]
+ ]});
+GUIDE.push({id:"standing", part:"Āsana", group:"Standing poses",
+ intro:"Standing practices for strength, balance and posture. Stand with the weight even on both feet.",
+ items:[
+ ["Bandha hasta utthānāsana","locked hand raising",["Cross the wrists in front of the body.","Raise the arms overhead, crossed, looking up; open them out to the sides.","Bring them back overhead, cross, and lower. 5–10 times."],"In raising, out opening, in crossing above, out lowering.","Corrects round shoulders; improves breathing capacity.",""],
+ ["Ākarṇa dhanurāsana","bow and arrow",["Step one foot forward, one fist forward like holding a bow.","Breathing in, draw the other fist back to the ear like drawing the string.","Release forward breathing out. Change sides."],"In drawing, out releasing.","Works the deep muscles of the shoulders and neck, where tension collects.",""],
+ ["Tāḍāsana","palm tree",["Fingers interlocked on the head, eyes on a point a little above eye level.","Breathing in, stretch the arms up and rise onto the toes.","Hold, then lower. 5–10 times."],"In rising, out lowering.","Stretches the whole spine; builds balance; helps growing children.",""],
+ ["Tiryak tāḍāsana","swaying palm tree",["Feet wide, arms overhead, palms up.","Bend to one side from the waist, without leaning forward or back.","Up, then the other side. 10 rounds."],"Out bending, in coming up.","Loosens the waist; balances the left and right sides.",""],
+ ["Kaṭi cakrāsana","waist rotation",["Feet apart, arms at shoulder height.","Twist and wrap the arms around the body, looking over the shoulder.","Alternate sides, loosely. 10 rounds."],"Out twisting, in returning.","Loosens the back, waist and hips; relieves tension at any time.",""],
+ ["Tiryak kaṭi cakrāsana","swaying waist rotation",["Arms overhead, palms out.","Bend forward to a right angle, back flat.","Swing the trunk to one side, then the other, then centre."],"Hold the breath while swinging.","Strengthens the back; improves balance.","Strenuous: not with back problems, slipped disc or sciatica."],
+ ["Meru pṛṣṭhāsana","spine and back pose",["Fingers on the shoulders, elbows out.","Twist the upper body to each side.","5–10 each side."],"Out twisting, in returning.","Tones the back; trims the waist.","Avoid with a stiff or painful back."],
+ ["Utthānāsana","squat and rise",["Feet a metre apart, toes out, hands clasped in front.","Bend the knees, back straight, in three stages: shallow, half, deep.","Come up each time."],"Out going down, in coming up.","Strengthens the mid-back, pelvis, thighs, knees and ankles.","Only the first stages with knee problems. Not with a prolapsed uterus. In pregnancy, only the first 2 stages."],
+ ["Druta utkaṭāsana","dynamic energy pose",["Feet together, arms straight overhead.","Bend the knees and lower in stages, finally down to the floor.","Come up breathing in."],"Out lowering, in rising.","Strengthens the back and legs.","Not in pregnancy; otherwise as utthānāsana."],
+ ["Samakoṇāsana","right angle pose",["Arms up, hands hanging loose from the wrists.","Bend forward from the hips until the back is flat and horizontal.","Hold up to 5 seconds; come up."],"Out bending, hold, in rising.","Works the shoulders and upper back; improves posture.","Not with acute sciatica. With backache, bend from the hips, not the waist."],
+ ["Dvikoṇāsana","double angle pose",["Fingers interlocked behind the back.","Bend forward to horizontal and lift the arms up behind.","Lower the arms and come up. Up to 10 times."],"Out bending, in lifting the arms.","Strengthens the upper back between the shoulder blades; opens the chest.",""],
+ ["Trikoṇāsana","triangle",["Feet wide, arms out at shoulder height.","Bend sideways and bring one hand down to the foot, the other arm up; look up.","Come up and change sides. Several variations twist and reach further."],"Out bending, hold, in rising.","Stretches the sides, legs and spine; tones the nerves along the spine.","Twisting variations are not for those with back problems."],
+ ["Utthita lolāsana","swinging while standing",["Feet a metre apart, arms up, hands loose.","Swing the trunk down through the legs like a rag doll, breathing out through the mouth.","A few gentle swings, then come up."],"In through the nose going up; out through the mouth swinging down.","Removes tiredness; stretches the back and hamstrings; good before pranayama.","Not with dizziness, high blood pressure or back problems."],
+ ["Dolāsana","pendulum pose",["Feet wide, hands behind the neck.","Bend forward towards one knee and swing the head across to the other knee.","3 swings each way."],"Out bending, hold out while swinging.","Strengthens the back and hamstrings; brings blood to the head.","Not with dizziness, high blood pressure, sciatica or hiatus hernia."]
+ ]});
+GUIDE.push({id:"surya", part:"Āsana", group:"Sūrya namaskāra (salute to the sun)",
+ intro:"A flowing sequence of 12 positions that loosens, stretches and warms the whole body. One round is the 12 positions done twice, leading with the right leg and then the left. Start with a few rounds slowly and build up. Rest in śavāsana afterwards. Each position has its own mantra (a traditional name of the sun).",
+ caution:"Not with high blood pressure, heart disease, after a stroke, or with hernia or intestinal tuberculosis. With back problems such as slipped disc or sciatica, ask a doctor first. Stop if fever, inflammation, boils or rashes appear. Skip it at the start of menstruation. In pregnancy, only with care up to the 12th week; after childbirth, start again after about 40 days.",
+ items:[
+ ["1. Praṇāmāsana","prayer pose",["Stand with the feet together, palms together at the chest.","Relax and collect yourself."],"Normal.","Settles the mind. Mantra: Om Mitrāya namaḥ.",""],
+ ["2. Hasta utthānāsana","raised arms",["Raise the arms and bend gently back."],"In.","Opens the chest and abdomen. Mantra: Om Ravaye namaḥ.",""],
+ ["3. Pādahastāsana","hand to foot",["Fold forward from the hips; hands down beside the feet, knees straight."],"Out.","Stretches the back and legs. Mantra: Om Sūryāya namaḥ.","With back problems, bend only to a right angle."],
+ ["4. Aśva sañcālanāsana","equestrian pose",["Step the right leg back, knee down; front knee bent; look up."],"In.","Stretches the hips and front of the body. Mantra: Om Bhānave namaḥ.","Go easy with knee or ankle problems."],
+ ["5. Parvatāsana","mountain pose",["Take the left foot back too; hips up, head between the arms, heels towards the floor."],"Out.","Strengthens arms and legs; stretches the back. Mantra: Om Khagāya namaḥ.",""],
+ ["6. Aṣṭāṅga namaskāra","eight-point salute",["Lower knees, chest and chin to the floor, hips up.","Only toes, knees, chest, hands and chin touch the floor."],"Breath held out.","Strengthens arms and legs; opens the chest. Mantra: Om Pūṣṇe namaḥ.",""],
+ ["7. Bhujaṅgāsana","cobra pose",["Slide forward and lift the chest into cobra, hips on the floor."],"In.","Bends the spine back; tones the abdomen. Mantra: Om Hiraṇyagarbhāya namaḥ.",""],
+ ["8. Parvatāsana","mountain pose",["Push the hips back up into the mountain."],"Out.","Mantra: Om Marīcaye namaḥ.",""],
+ ["9. Aśva sañcālanāsana","equestrian pose",["Bring the right foot forward between the hands; left knee down; look up."],"In.","Mantra: Om Ādityāya namaḥ.",""],
+ ["10. Pādahastāsana","hand to foot",["Bring the left foot forward; fold over the legs."],"Out.","Mantra: Om Savitre namaḥ.",""],
+ ["11. Hasta utthānāsana","raised arms",["Come up, arms overhead, bending gently back."],"In.","Mantra: Om Arkāya namaḥ.",""],
+ ["12. Praṇāmāsana","prayer pose",["Palms back to the chest."],"Out.","Mantra: Om Bhāskarāya namaḥ.",""]
+ ]});
+GUIDE.push({id:"chandra", part:"Āsana", group:"Candra namaskāra (salute to the moon)",
+ intro:"The same flow as the sun salute, with one extra position: after the equestrian pose, raise both arms overhead and arch back into a crescent, ardha candrāsana (half moon pose). The first half of the round starts with the left leg back. It has its own set of 14 mantras, names of the goddess (Om Kāmeśvaryai namaḥ, Om Bhagamālinyai namaḥ, and so on). It is calmer and is traditionally done in the evening or at night.",
+ caution:"As for the sun salute.",
+ items:[
+ ["Ardha candrāsana","half moon pose (in the moon salute)",["From the equestrian pose, raise both arms overhead.","Arch the back and look up, making a curve from fingers to toes.","Hold briefly, then hands back down."],"In while arching; hold in the pose.","Builds balance and concentration.",""]
+ ]});
+GUIDE.push({id:"padma", part:"Āsana", group:"Padmāsana group (in lotus)",
+ intro:"Intermediate poses done sitting in lotus. Only try these once padmāsana is comfortable. Change the cross of the legs and repeat.",
+ items:[
+ ["Yogamudrāsana","psychic union pose",["In lotus, hold one wrist behind the back.","Breathing out, fold forward, forehead towards the floor.","Relax there, then come up breathing in."],"Out folding; slow and deep in the pose.","Massages the abdomen; relieves constipation and indigestion; stretches the back.","Not with serious eye, back or heart problems, high blood pressure, or soon after surgery or childbirth."],
+ ["Matsyāsana","fish pose",["In lotus, lean back on the elbows.","Arch the back and rest the crown of the head on the floor; hold the big toes.","Breathe deeply; come out the same way."],"Slow and deep.","Stretches the abdomen; good for asthma and bronchitis (opens the chest); counterpose to the shoulder stand.","Not with heart disease, peptic ulcer, hernia, back problems, serious illness, or in pregnancy."],
+ ["Gupta padmāsana","hidden lotus",["In lotus, lean forward onto the knees and lie face down.","Chin on the floor, palms together behind the back.","Relax."],"Natural.","Corrects the posture of the spine; calming.",""],
+ ["Baddha padmāsana","locked lotus",["In lotus, cross the arms behind the back.","Hold the right big toe with the right hand and the left with the left.","Stay as long as comfortable. A variation folds forward."],"Slow and deep.","Eases pain in the shoulders, arms and back; opens the chest.","As yogamudrāsana; also not with hernia."],
+ ["Lolāsana","swinging pose",["In lotus, palms on the floor beside the thighs.","Breathe in and lift the whole body on the hands; swing back and forth.","Lower. 3–5 rounds."],"Hold the breath in while up.","Strengthens arms, wrists, shoulders and abdomen.","Strenuous: not with heart disease, high blood pressure, prolapse, hernia or back pain."],
+ ["Kukkuṭāsana","cockerel pose",["In lotus, push the arms through between calves and thighs to the elbows.","Palms on the floor; lift the body and balance on the hands."],"In lifting; normal in the pose.","Strengthens arms and shoulders; builds balance.","As lolāsana."],
+ ["Garbhāsana","womb pose",["As the cockerel, then fold the arms up and hold the ears.","Balance on the tailbone."],"Shallow in the pose.","Calms an excited or angry mind; gives a sense of security; massages the abdomen.",""],
+ ["Tolāṅgulāsana","weighing scale",["In lotus, lean back to 45° on the forearms, hands under the buttocks.","Lift trunk and legs so you rest on buttocks and forearms; chin lock if comfortable.","Lower. Up to 5 times."],"Hold the breath in with the chin lock, only as long as comfortable.","Tones the abdomen; strengthens the back and thighs.",""]
+ ]});
+GUIDE.push({id:"back", part:"Āsana", group:"Back bends",
+ intro:"Back bends open the chest, stimulate the body and strengthen the back. Follow them with a forward bend as a counterpose.",
+ items:[
+ ["Saral bhujaṅgāsana","easy cobra",["Lie on the front, forearms on the floor beside the head.","Lift head, shoulders and chest, upper arms vertical, elbows down.","Relax there."],"In lifting, normal in the pose.","Good for a stiff back; a gentle start.",""],
+ ["Bhujaṅgāsana","cobra",["Lie on the front, hands under the shoulders, elbows in.","Lift the head, then the chest, using the back more than the arms; hips stay down.","Hold, then lower slowly."],"In lifting; normal in the pose; out lowering.","Keeps the spine supple; eases backache; helps menstrual problems, appetite and constipation.","Not with peptic ulcer, hernia, intestinal tuberculosis or overactive thyroid without a teacher."],
+ ["Tiryak bhujaṅgāsana","twisting cobra",["As cobra, with the feet apart on the toes.","In the pose, turn the head and look over each shoulder at the opposite heel."],"Out turning, in to centre.","As cobra, with more effect on the intestines.",""],
+ ["Sarpāsana","snake pose",["Lie on the front, fingers interlocked on the buttocks.","Lift the chest and stretch the arms back and up.","Hold, then lower."],"Hold the breath in while lifted.","Strengthens the back; corrects rounded shoulders.","As cobra; also not with heart disease or high blood pressure."],
+ ["Ardha śalabhāsana","half locust",["Lie on the front, hands under the thighs, chin on the floor.","Lift one straight leg; hold; lower.","Alternate legs."],"Hold the breath in while the leg is up.","Good for beginners with a weak or stiff back; tones the back and pelvis.",""],
+ ["Śalabhāsana","locust",["Lie on the front, hands under the body, chin down.","Lift both legs, straight and together, using arms and lower back.","Hold, then lower."],"Hold the breath in while lifted.","Strengthens the lower back; helps mild sciatica and backache; stimulates appetite.","Hard work: not with a weak heart, coronary thrombosis or high blood pressure; also not with peptic ulcer, hernia or intestinal tuberculosis."],
+ ["Saral dhanurāsana","easy bow",["Lie on the front, hold the ankles, knees on the floor.","Push the feet back and lift the head and chest."],"Hold in while lifting; slow in the pose.","A milder bow; good for the lungs.",""],
+ ["Dhanurāsana","bow pose",["Lie on the front, hold the ankles.","Push the feet away to lift thighs, chest and head; rock on the abdomen if comfortable.","Lower slowly."],"Hold in while lifting, then slow breathing.","Massages the whole digestive tract; tones the pancreas and kidneys.","Not with a weak heart, high blood pressure, hernia, colitis or ulcers. Not before sleep (it is stimulating)."],
+ ["Kandharāsana","shoulder pose",["Lie on the back, feet by the buttocks, hold the ankles.","Lift the hips and arch the back, chest towards the chin.","Hold, then lower."],"Hold in while lifting, or slow breathing.","Realigns the spine; relieves backache; tones the reproductive organs.","Not with ulcers or abdominal hernia. In late pregnancy lift no more than about 15 cm."],
+ ["Ardha candrāsana","half moon",["From the equestrian lunge, raise the palms overhead.","Arch the head and upper body back in a crescent curve."],"In raising the arms; hold.","Strengthens the whole body; opens neck, shoulders and chest; improves balance.","Not with knee, ankle or back injury."],
+ ["Utthān pṛṣṭhāsana","lizard pose",["Lie on the front, arms crossed under the chest.","Rise onto knees and elbows, then stretch the chest and chin down behind the forearms.","Return. Several rounds."],"Out into the stretch.","Strengthens the chest and diaphragm; relieves tightness between the shoulder blades.",""],
+ ["Setu āsana","bridge (from sitting)",["Sit, hands behind you, fingers back.","Lift the hips so arms and legs are straight; let the head hang back.","Lower. Up to 5 times."],"Hold in while lifted.","Strengthens shoulders, thighs and wrists.","Not with high blood pressure, heart disease, cervical spondylosis, hernia, ulcers or weak wrists."],
+ ["Gomukhāsana","cow's face pose",["Sit with one knee stacked on the other.","One hand over the shoulder, the other behind the back; clasp the fingers.","Spine upright. Change sides."],"Normal.","Very relaxing if held 10 minutes or more; eases backache, sciatica, stiff shoulders and neck.",""],
+ ["Saithalyāsana","animal relaxation pose",["One foot at the opposite inner thigh, the other heel beside the hip.","Turn to the front knee, raise the arms, fold forward.","Relax, come up, change sides."],"Out folding; normal in the pose.","Opens the hips; balances the nervous system.","With lower back problems, fold only as far as is comfortable."]
+ ]});
+GUIDE.push({id:"forward", part:"Āsana", group:"Forward bends",
+ intro:"Forward bends stretch the back and hamstrings and compress the abdomen. Bend from the hips and let the muscles release; never force or bounce.",
+ items:[
+ ["Paścimottānāsana","back stretch",["Sit, legs straight, hands on the knees.","Breathing out, fold forward from the hips and hold whatever you can reach.","Relax into it; use the arms, not the back."],"Out folding; slow in the pose.","Stretches the hamstrings and hips; massages the abdominal organs.","Not with slipped disc, sciatica or hernia."],
+ ["Gatyātmak paścimottānāsana","dynamic back stretch",["Lie with the arms overhead.","Sit up and fold forward in one movement; return.","Up to 10 rounds."],"In sitting up, out folding.","As above, more energising.","As above; also not with heart disease, high blood pressure or any back problem."],
+ ["Pāda prasār paścimottānāsana","legs spread back stretch",["Legs wide, fingers interlocked behind the back.","Fold over each leg in turn with the arms raised behind, then to the centre."],"Out folding.","Stretches the inner legs and opens the chest.","Master paścimottānāsana first."],
+ ["Jānu śīrṣāsana","head to knee",["One heel against the perineum, the other leg straight.","Fold forward over the straight leg.","Change sides."],"Out folding.","As paścimottānāsana; loosens the legs for sitting.",""],
+ ["Ardha padma paścimottānāsana","half lotus back stretch",["One foot in half lotus, the hand behind holding its toes.","Fold forward over the straight leg."],"Out folding.","The heel presses the abdomen, helping the bowels.",""],
+ ["Hasta pāda aṅguṣṭhāsana","finger to toe stretch",["Lie on one side in a straight line.","Raise the top arm and leg and hold the big toe.","Lower. Change sides."],"In raising, out lowering.","Loosens the hips; improves balance.","Not with sciatica."],
+ ["Meru ākarṣaṇāsana","spinal bending pose",["Lie on the side, head propped on the hand.","Raise the top leg and hold the big toe."],"Hold in while lifted.","Stretches the sides and inner thighs.","Not with slipped disc, sciatica or cervical problems."],
+ ["Pādahastāsana","hand to foot (standing)",["Stand, fold forward slowly from the head down, body loose.","Hands under the toes or beside the feet.","Come up slowly."],"Out folding; slow in the pose.","Aids digestion; brings blood to the head.","Not with serious back problems, sciatica, heart disease, high blood pressure or hernia."],
+ ["Śīrṣa aṅguṣṭha yogāsana","head to toe pose",["Feet wide, hands clasped behind.","Turn to one side and bend down towards the foot, arms raised."],"Out bending.","Stretches the legs and sides; helps the waist.","Not with heart disease, high blood pressure or back problems."],
+ ["Utthita jānu śīrṣāsana","standing head between knees",["Fold forward, wrap the arms behind the calves.","Draw the head towards the knees."],"Hold the breath out while folded.","Stretches the hamstrings; brings blood to the brain.","Not with back problems."],
+ ["Eka pādottānāsana","one leg raised to head",["One heel under the perineum, the other foot held with both hands.","Straighten that leg upwards and bring the knee to the nose.","Max 5 times each side."],"Hold in while lifting.","Makes the hips and hamstrings flexible.","Not with back problems or a displaced tailbone."]
+ ]});
+GUIDE.push({id:"twist", part:"Āsana", group:"Spinal twists",
+ intro:"Twists keep the spine healthy. Include at least one in every session, after the forward and back bends.",
+ items:[
+ ["Meru vakrāsana","spinal twist (simple)",["Sit, legs straight, one knee bent with the foot outside the other knee.","Both hands on the floor behind, turn towards the bent knee."],"Out twisting.","Good for beginners; eases backache and mild sciatica.",""],
+ ["Bhū namanāsana","spinal twist prostration",["Sit, hands to one side.","Turn 90° and bring the forehead to the floor near the hands."],"Out folding.","Stretches the lower back.","Not with back problems, ulcer, hernia, overactive thyroid, high blood pressure or heart trouble."],
+ ["Ardha matsyendrāsana","half spinal twist",["Right foot outside the left knee; left heel by the right hip.","Left arm outside the right knee, holding the right foot; right hand behind.","Twist right and look over the shoulder. Change sides."],"Out twisting; slow in the pose.","Tones the spinal nerves; relieves lumbago; helps digestion.","Not in pregnancy, or with sciatica or slipped disc. With ulcer, hernia or overactive thyroid, only with a teacher."],
+ ["Parivṛtti jānu śīrṣāsana","spiralled head to knee",["Legs wide, one heel at the perineum.","Lean sideways over the straight leg, both hands holding its foot, chest turned up."],"Out into the stretch.","A strong side stretch.","Not in pregnancy or with back problems."]
+ ]});
+GUIDE.push({id:"invert", part:"Āsana", group:"Upside-down poses",
+ intro:"Upside-down poses send blood to the head and drain it from the legs and abdomen. They are refreshing, reduce anxiety and steady the mind. Rules: practise at least 3 hours after food, never straight after vigorous exercise, on a folded blanket (never a soft bed), away from furniture. Hold for only a few seconds at first. Rest in śavāsana afterwards and do the counterpose. Put them near the end of a session.",
+ caution:"Not with heart disease, high blood pressure, back problems (especially slipped disc), hardened arteries, glaucoma, an active ear infection, brain disease, or neck problems (for poses that put weight on the neck). Not in pregnancy or during menstruation. Take extra care after operations, with inflammation, and in old age.",
+ items:[
+ ["Bhūmi pāda mastakāsana","half headstand",["From hands and knees, crown of the head on the floor.","Straighten the legs, hips up; clasp the hands behind the back.","Hold briefly; rest in hare pose."],"Normal.","Gets the head used to extra blood; helps low blood pressure.","As above."],
+ ["Mūrdhāsana","crown-based pose",["Feet a metre apart, crown of the head on the floor in front.","Hands behind the back; rise onto the toes."],"Normal in the pose.","As the half headstand.","As above."],
+ ["Viparīta karaṇī āsana","inverted pose",["Lie on the back, raise the straight legs over you.","Lift the hips and support them with the hands; legs vertical, trunk at an angle.","Hold, then roll down slowly."],"Slow and deep in the pose.","A gentler inversion; used in kriyā yoga.","As above."],
+ ["Sarvāṅgāsana","shoulder stand",["Lie on a blanket, raise the legs, then roll the back up.","Support the back with the hands; body vertical, chin against the chest.","Hold, then come down slowly, vertebra by vertebra."],"Slow abdominal breathing in the pose.","Acts on the thyroid; balances many body systems; calms the mind.","Not with enlarged thyroid, liver or spleen, cervical spondylitis, slipped disc, high blood pressure, heart disease, weak eye blood vessels or thrombosis. Counterpose: fish pose."],
+ ["Padma sarvāṅgāsana","shoulder stand in lotus",["In shoulder stand, fold the legs into lotus."],"Normal.","Extra stretch to the pelvis.","For strong, healthy bodies only; as above plus knee problems."],
+ ["Pūrva halāsana","preliminary plough",["Lie on the back, raise the legs to vertical.","Bring them over to 45°, open and close them, lower slowly."],"Hold the breath in throughout.","Prepares for the plough; activates the intestines.","Not for the old or frail, or with hernia, sciatica or slipped disc."],
+ ["Halāsana","plough",["Raise the legs and roll the back up.","Lower the toes towards the floor behind the head; support the back.","Come down slowly."],"Slow and deep in the pose.","Massages the abdominal organs; aids digestion.","Not with hernia, slipped disc, sciatica, high blood pressure, serious back problems or arthritis of the neck."],
+ ["Druta halāsana","dynamic plough",["Roll quickly back into the plough, touch the floor, roll forward and fold into paścimottānāsana."],"In rolling back, out folding.","Strengthens the back and abdomen; aids digestion.","Not with hernia, back or neck problems, high blood pressure or heart disease."],
+ ["Ardha padma halāsana","half lotus plough",["One leg in half lotus; roll back with the straight leg, then forward over it."],"As druta halāsana.","As druta halāsana.","Also not with knee problems."],
+ ["Stambhan āsana","posture of retention (with a partner)",["Two people lie head to head, holding hands.","Each lifts the legs in turn, holding the breath out."],"Hold the breath out while lifting.","Strength and teamwork.","As the other inversions."],
+ ["Śīrṣāsana","headstand",["Kneel, forearms on a blanket, fingers interlocked; crown of the head in the hands.","Lift the hips, walk the feet in, raise the knees, then straighten the legs.","Hold briefly at first; come down slowly and rest in hare pose, then stand in tāḍāsana."],"Normal while learning; slow and deep in the pose.","Called the king of āsanas; refreshes body and mind; relieves anxiety.","Not with neck problems, headache, high blood pressure, heart disease, thrombosis, chronic catarrh or constipation, kidney problems, severe short sight or weak eye blood vessels."],
+ ["Sālamba śīrṣāsana","supported headstand",["Head and hands form a triangle on the floor, forearms vertical.","Walk the feet in and lift the legs."],"Hold in while going up.","As the headstand.","As the headstand."],
+ ["Nirālamba śīrṣāsana","unsupported headstand",["Hands flat in front of the chest, arms straight; head down.","Walk in and raise the legs in stages."],"","As the headstand.","As the headstand; advanced."],
+ ["Ūrdhva padmāsana","headstand in lotus",["In the headstand, fold the legs into lotus."],"Normal.","Opens the chest and pelvis.","Strong, healthy bodies only."],
+ ["Kapāli āsana","forehead supported pose",["From the headstand, shift the weight onto the forehead."],"","An advanced balance.","As the headstand."]
+ ]});
+GUIDE.push({id:"balance", part:"Āsana", group:"Balancing poses",
+ intro:"Balancing poses train the nervous system and concentration. Fix the eyes on one point in front. If you lose balance, simply start again calmly.",
+ items:[
+ ["Eka pāda praṇāmāsana","one-legged prayer pose",["Stand, eyes on a point.","Put one sole against the opposite inner thigh, knee out.","Palms together at the chest. Change sides."],"Normal.","Builds balance; strengthens the legs and feet. (Called the tree pose in some styles.)",""],
+ ["Naṭavarāsana","Krishna's pose",["Stand on one leg, the other foot crossed in front, toes resting on the floor.","Hands held to one side as if playing a flute."],"Normal.","Balance and concentration.",""],
+ ["Garuḍāsana","eagle pose",["Wrap one leg around the other, and one arm around the other, palms together.","Bend the standing knee and lower a little."],"Normal.","Concentration; loosens shoulders, arms and legs.",""],
+ ["Tāṇḍavāsana","Shiva's dance",["Lift one knee to hip height, foot pointing across.","Arms in a dance shape; gaze at the horizon."],"Normal.","Balance, control and concentration.",""],
+ ["Saral naṭarājāsana","preparatory Shiva's pose",["Hold one ankle behind you and lift the leg back.","Reach the other arm forward and up."],"Normal.","Prepares for naṭarājāsana.",""],
+ ["Naṭarājāsana","Shiva's pose",["Hold the big toe behind with the elbow pointing up and lift the foot towards the head.","Other arm forward and up."],"Normal.","Strengthens the back, shoulders and legs; balance.","Not with a weak heart, high blood pressure, back problems, hernia, colitis, ulcers or dizziness."],
+ ["Eka pādāsana","one foot pose",["Arms overhead, fingers interlocked.","Hinge forward on one leg, the other leg back, until arms, trunk and leg are one horizontal line."],"Out going into the pose; normal in it.","Strengthens arms, back and legs; balance.","Not with lower back problems, heart problems or high blood pressure."],
+ ["Bakāsana","crane pose (standing)",["Fold forward on one leg, hands to that foot.","Lift the other leg high behind; forehead to the knee."],"Out folding; normal in the pose.","Strengthens the back and legs; balance.","Not with back or heart problems, high blood pressure or dizziness."],
+ ["Utthita hasta pādāṅguṣṭhāsana","raised hand to big toe",["Hold one big toe and straighten that leg forward.","Other arm out to the side."],"Out straightening the leg; deep in the pose.","Strengthens hips and legs; stretches the hamstrings.","Not with sciatica or hip problems."],
+ ["Merudaṇḍāsana","spinal column pose",["Sit, hold the big toes, lean back onto the tailbone.","Straighten the legs up and open them wide; close and lower."],"Hold in while balancing.","Tones the abdomen; strengthens the back.","Not with high blood pressure, heart disease, slipped disc, sciatica or problems at the base of the spine."],
+ ["Nirālamba paścimottānāsana","unsupported back stretch",["Sit, hold the soles, lean back and lift the feet.","Straighten the legs and draw them towards the face, balancing on the buttocks."],"Hold in while balancing.","As paścimottānāsana, plus balance.","Not with slipped disc, sciatica, high blood pressure or heart disease."],
+ ["Ardha padma padottānāsana","half lotus leg stretch",["One foot in half lotus; hold the other leg under the thigh.","Lean back and straighten that leg up."],"Hold in while balancing.","Balance; helps the bowels.",""],
+ ["Ardha baddha padmottānāsana","half lotus forward bend (standing)",["Stand on one leg, the other foot in half lotus on the thigh.","Fold forward, hands to the floor, forehead to the knee."],"Out folding.","Aids digestion; strengthens the legs.","Not with sciatica, slipped disc, hernia, weak legs or high blood pressure."],
+ ["Vātāyanāsana","flying horse pose",["Stand on one leg, the other foot in half lotus, palms together.","Bend the standing knee and lower until the bent knee touches the floor."],"Hold in while going down.","Strengthens the legs and knees.","Strenuous: not with sciatica, slipped disc, weak back, hips, knees or ankles, hernia, heart problems or high blood pressure."],
+ ["Pāda aṅguṣṭhāsana","tiptoe pose",["Squat on the toes, one heel pressing the perineum.","Put the other foot on that thigh; palms together."],"Normal.","Strengthens the toes and ankles; concentration.","Not with sciatica, slipped disc, or ankle or knee problems."],
+ ["Baka dhyānāsana","patient crane (arm balance)",["Squat, hands flat in front, knees against the upper arms.","Lean forward until the feet lift; balance on the hands."],"Hold in briefly, or normal if held longer.","Strengthens arms and wrists; balance. (Called crow pose in some styles.)","Not with high blood pressure, heart disease or a history of stroke (thrombosis)."],
+ ["Eka pāda baka dhyānāsana","one-legged crane",["From the crane, stretch one leg straight back."],"As the crane.","As the crane.","As the crane."],
+ ["Dvi hasta bhujāsana","two hands and arms pose",["Squat, hands between the feet.","Rest each thigh on the back of the upper arm and lift the feet."],"Normal.","Strengthens the arms; tones the abdomen.","Not with sciatica, slipped disc, weak back, hernia, heart problems or high blood pressure."],
+ ["Eka hasta bhujāsana","single hand and arm pose",["Sit; hook one knee high over the same upper arm.","Hands down, lift the body with the other leg straight forward."],"Hold in while lifted.","Strengthens arms and abdomen.","As above."],
+ ["Haṁsāsana","swan pose",["Kneel, hands down with fingers back, elbows together under the abdomen.","Straighten the legs back, toes on the floor."],"Hold out briefly, or breathe deeply.","Massages the digestive organs. Prepares for the peacock.","Not with ulcers, hyperacidity, hernia or high blood pressure. Never in pregnancy."],
+ ["Santolanāsana","balancing pose (plank)",["From hands and knees, straighten the legs so the body is one straight line.","Arms vertical; hold briefly. Up to 5 times. Variations turn to the side on one arm."],"Normal.","Strengthens arms, shoulders, spine and thighs; inner steadiness.","Side variations not with high blood pressure, heart problems or hernia."],
+ ["Vasiṣṭhāsana","sage Vasishtha's pose",["Side plank on one hand.","Hold the top big toe and raise that leg vertical; look up at it."],"Hold in.","Balance; strengthens arms and lower back.","Not with hernia, high blood pressure, heart disease, back problems, dizziness or weak limbs."]
+ ]});
+GUIDE.push({id:"advanced", part:"Āsana", group:"Advanced poses",
+ intro:"Only for a very flexible, strong and healthy body, after the beginner and intermediate poses are easy. Learn these from a teacher. They are listed briefly here for reference.",
+ caution:"In general, avoid this whole group with heart disease, high blood pressure, hernia, back problems, or during illness or pregnancy. Never force a pose.",
+ items:[
+ ["Pūrṇa bhujaṅgāsana","full cobra",["From cobra, bend the knees and bring the feet to the back of the head."],"Normal in the pose.","A deep back bend.","Not with any back or neck condition, ulcer, hernia, overactive thyroid, high blood pressure or heart disease."],
+ ["Kūrmāsana","tortoise",["Legs wide, slide the arms under the knees and out behind.","Straighten the legs so the chest moves to the floor."],"Out folding.","Calming and introverting; tones the abdomen.","Not with slipped disc, sciatica, hernia or chronic arthritis."],
+ ["Pūrṇa śalabhāsana","full locust",["From locust, swing the legs up to vertical, balancing on the chin, chest and arms.","Bend the knees and bring the toes to the head."],"Hold in while going up.","Strong back and pelvis.","Only for the fit with a very supple back; not with a weak heart or high blood pressure."],
+ ["Pūrṇa dhanurāsana","full bow",["Hold the feet with elbows pointing up and pull them towards the head."],"Hold in while lifting.","Deep version of the bow.","As the bow; for a very supple back only."],
+ ["Dhanurākarṣaṇāsana","archer's pose",["Sit, hold one foot with the opposite hand and draw it up towards the ear, like drawing a bow."],"In drawing up.","Loosens the hips; tones the abdomen.","Not with slipped disc, sciatica or hip dislocation."],
+ ["Pṛṣṭhāsana","back pose",["Stand, toes out; bend the knees and lean far back to hold the ankles."],"Out bending back.","Stretches the abdomen; strengthens the legs.","Not with stomach ulcers, high blood pressure, coronary thrombosis or back problems."],
+ ["Parighāsana","gate / cross-bar pose",["Kneel, stretch one leg out to the side.","Bend sideways over it, arms overhead."],"Out bending.","Side stretch for the pelvis and trunk.","Not with back problems."],
+ ["Cakrāsana","wheel",["Lie on the back, feet by the hips, hands by the head.","Push up into a full arch."],"Hold in while rising.","Strengthens the whole body; acts on the glands.","Not with any illness, weak wrists or back, in pregnancy, or when tired."],
+ ["Hanumānāsana","Hanuman's pose (splits)",["Slide one foot forward and the other back until both legs lie flat in one line."],"Normal.","Flexibility in the legs and hips.","Never with slipped disc, sciatica, hernia or hip dislocation."],
+ ["Brahmacaryāsana","celibate's pose",["Sit, hands beside the hips; lift the whole body with straight legs, balancing on the hands."],"Hold in while lifted.","Strengthens arms, abdomen and thighs.","Not with high blood pressure, heart disease or hernia."],
+ ["Grīvāsana","neck pose",["From lying, feet near the hips, rise onto the crown of the head and feet; cross the arms on the chest."],"Hold in while rising.","Strengthens neck, back and thighs.","Only in sound health; not with any neck condition."],
+ ["Śīrṣapāda bhūmi sparśāsana","head and feet on the ground",["From lying, arch up onto the head and soles of the feet."],"Hold in.","Strengthens the back and neck.","Only in sound health."],
+ ["Pūrṇa matsyendrāsana","full spinal twist",["One foot in half lotus, the other outside the knee; twist fully and hold the foot."],"Out twisting.","As the half twist, deeper.","Not with ulcer, hernia, overactive thyroid, sciatica or slipped disc."],
+ ["Mayūrāsana","peacock",["Kneel, hands down with fingers back, elbows into the abdomen.","Stretch the legs back and lift the whole body level, balancing on the hands."],"Out lifting.","Stimulates digestion and elimination.","Not with high blood pressure, heart disease, hernia, ulcer, or any illness. Never in the same session as upside-down poses."],
+ ["Padma mayūrāsana","peacock in lotus",["As the peacock, legs folded in lotus."],"As the peacock.","As the peacock.","As the peacock; also not with knee problems."],
+ ["Mūlabandhāsana","perineal contraction pose",["Soles together, sit up onto the heels so they press the perineum."],"Normal.","Brings about the root lock naturally.","Only with very flexible knees and ankles."],
+ ["Gorakṣāsana","Gorakhnath's pose",["Soles together, heels up under the body, feet vertical; hold the heels crossed."],"Normal.","Makes the legs and feet very supple.","Only with very flexible knees and ankles."],
+ ["Aṣṭāvakrāsana","eight-twist pose",["One leg over the arm, the other crossed on it; lift and lean forward, legs to the side."],"Out going in.","Strengthens wrists, arms and abdomen.","Only with strong arms and shoulders; not with heart, blood pressure, back or hip problems."],
+ ["Vṛścikāsana","scorpion",["From headstand, move onto the forearms and lower the feet to the head."],"","Advanced inversion.","Only if all upside-down poses are easy."],
+ ["Eka pāda śirāsana","one foot to head",["Sit, lift one leg with the arms and place it behind the head."],"Slow in the pose.","Massages the abdomen.","Only with a very flexible body; not with sciatica, hip problems or hernia."],
+ ["Utthān eka pāda śirāsana","standing foot to head",["With one leg behind the head, come up to standing."],"In rising.","As above, plus balance.","Very hard on the knees and ankles."],
+ ["Dvi pāda śirāsana","two feet to head",["Both legs behind the neck, ankles crossed; balance on the tailbone or hands."],"Normal.","As below.","Very flexible bodies only."],
+ ["Dvi pāda kandharāsana","two-legged shoulder pose",["Lying on the back, bring both feet behind the head."],"Slow in the pose.","Massages the solar plexus and adrenals.","Very flexible bodies only; not with back problems."],
+ ["Padma parvatāsana","lotus mountain",["In lotus, rise onto the knees and balance with palms together."],"Normal.","Balance.",""],
+ ["Kaśyapāsana","sage Kashyapa's pose",["Side plank with the top foot in half lotus, held from behind."],"Normal.","Strengthens shoulders, arms and legs; opens the chest.",""],
+ ["Viśvāmitrāsana","sage Vishvamitra's pose",["From a wide stance, hook one leg over the arm and balance, the other arm reaching up."],"In raising the arm.","Strength and balance.",""]
+ ]});
+GUIDE.push({id:"pranayama-rules", part:"Prāṇāyāma", group:"Prāṇāyāma: before you start",
+ intro:"Prāṇāyāma uses the breath to steady the body's energy and calm the mind. Go slowly and never strain. With advanced practice, especially long breath-holding, learn from a teacher.",
+ rules:[
+  ["When","Dawn is best; just after sunset is next. Calming practices can be done before sleep. Same time and place every day."],
+  ["Stomach","Empty: before breakfast, or 3–4 hours after a meal."],
+  ["Order","After cleansing practices and āsanas, before meditation. Do nāḍī śodhana in every session. Lie in śavāsana for a few minutes afterwards."],
+  ["Sitting","A steady sitting pose with the spine, neck and head upright (siddhāsana or padmāsana are best). Sitting against a wall or on a chair is fine if needed."],
+  ["Breath","Always through the nose unless told otherwise. Clear the nostrils first (neti, kapālabhāti, or the breath balancing pose)."],
+  ["Place","Quiet, clean, airy but not draughty; not under a fan, in air conditioning or in hot sun."],
+  ["Body","Bathe before. Wait half an hour before bathing after. Loose cotton clothes."],
+  ["Illness","Do not practise prāṇāyāma when ill; only simple breath awareness and abdominal breathing lying down."],
+  ["Signs","Constipation or less urine can appear at first. For dry stools, cut salt and spice and drink more water. For loose stools, stop for a few days and eat rice and curd."]
+ ],
+ items:[]});
+GUIDE.push({id:"breathing", part:"Prāṇāyāma", group:"Breathing basics",
+ intro:"Learn these first. They correct poor breathing habits and are the base for every prāṇāyāma.",
+ items:[
+ ["Natural breathing","breath awareness",["Sit or lie down and relax.","Watch the breath without changing it: cool coming in, warm going out.","Follow it from the nose down to the throat, chest and abdomen."],"Natural.","Very relaxing; can be done any time.",""],
+ ["Abdominal breathing","diaphragm breathing",["Lie in śavāsana, one hand on the navel, one on the chest.","Breathing in, let the abdomen rise; breathing out, let it fall. The chest stays still.","10 minutes."],"Slow and deep.","The most efficient everyday breathing; calming.",""],
+ ["Thoracic breathing","chest breathing",["Keep the abdomen still.","Breathe by widening and narrowing the ribcage."],"Slow.","Teaches you to feel the middle of the lungs. Useful to learn; not a habit to keep.",""],
+ ["Clavicular breathing","collarbone breathing",["After a full chest breath, breathe in a little more, feeling the collarbones lift.","Breathe out slowly."],"","Fills the top of the lungs. Normally only needed under great effort.",""],
+ ["Yogic breathing","full breath",["Breathe in: abdomen, then chest, then collarbones.","Breathe out in reverse: collarbones, chest, abdomen.","5–10 rounds, slowly; build up to about 10 minutes."],"As slow as is comfortable.","Calms the nerves, especially in stress or anger. Use it as a practice, not all the time.",""]
+ ]});
+GUIDE.push({id:"pranayama", part:"Prāṇāyāma", group:"Prāṇāyāma practices",
+ intro:"Hand position for nostril control (nāsāgra mudrā): right index and middle fingers resting on the eyebrow centre, thumb by the right nostril, ring finger by the left. Retention (kumbhaka) means holding the breath: inside after breathing in (antar) or outside after breathing out (bahir). Add retention only when the basic breath is easy.",
+ items:[
+ ["Nāḍī śodhana","alternate nostril breathing",["Technique 1: breathe in and out through the left nostril 5–10 times, then the right. Count the breath, building from 3 to 10.","Technique 2: in left, out right, in right, out left = one round. Start at an equal count (1:1), up to 10:10. Then make the out-breath twice as long (1:2), up to 10:20.","Technique 3 and on: add a hold inside, then later outside, slowly increasing the ratio. These need a teacher."],"Silent, smooth and never forced.","Balances the two sides of the brain and the nervous system; calms anxiety; improves concentration. The base of all prāṇāyāma.","Not with a cold, flu or fever. The longer counts are not for people with heart problems. The inward-turning stages are not for someone who is depressed or withdrawn."],
+ ["Śītalī","cooling breath",["Roll the tongue into a tube and stick it out.","Breathe in slowly through the tongue; close the mouth and breathe out through the nose.","9 rounds, up to 15 minutes in hot weather."],"Long, slow breath in through the tongue.","Cools the body and mind; calms emotional excitement.","Not with low blood pressure, asthma, bronchitis or a lot of mucus. Heart disease: no breath-holding. Avoid in cold weather."],
+ ["Śītkārī","hissing breath",["Teeth lightly together, lips apart.","Breathe in through the teeth with a hiss; close the mouth and breathe out through the nose."],"Slow.","As śītalī (for those who cannot roll the tongue).","As śītalī. Not with sensitive or missing teeth or dentures."],
+ ["Bhrāmarī","humming bee breath",["Sit, lips closed, teeth slightly apart.","Close the ears with the fingers.","Breathe in through the nose; breathe out slowly with a steady humming 'mmm', feeling the vibration in the head. 5–10 rounds."],"Slow out-breath with sound.","Relieves stress, anger, anxiety and insomnia; improves the voice; turns the mind inward.","Not lying down. Not with a severe ear infection. Heart disease: no breath-holding."],
+ ["Ujjāyī","psychic (ocean) breath",["Breathe slowly through the nose.","Gently narrow the throat so the breath makes a soft sound, like a sleeping baby.","Often done with the tongue folded back (khecarī)."],"Slow and deep; can be done any time, lying or sitting.","Calms the nervous system; helps insomnia; slightly warming.","Not for people who are very withdrawn. Heart disease: no locks or breath-holding with it."],
+ ["Bhastrikā","bellows breath",["Sit upright. Breathe in and out forcefully through the nose, using the abdomen, 10 times.","Then take one deep breath, breathe out, relax. That is one round. Up to 5 rounds.","Later techniques use one nostril at a time and add holds."],"Equal force in and out; slow, medium or fast. Rest between rounds.","Burns up toxins; energises; clears the lungs.","Hard work: rest after each round. No violent breathing, straining of the face or shaking. Not with high blood pressure, heart disease, hernia, gastric ulcer, stroke, epilepsy, retinal problems, glaucoma or vertigo. The elderly, people with asthma, chronic bronchitis or past tuberculosis, and women in the first three months of pregnancy: only with a teacher."],
+ ["Kapālabhāti","skull-shining breath",["Sit upright. Breathe out sharply through the nose by pulling in the abdomen.","Let the in-breath happen by itself as the abdomen relaxes.","10 quick breaths, then a deep breath. Up to 5 rounds; build up slowly."],"Active out, passive in; shoulders and face relaxed.","Cleans the lungs; energises the mind; tones the digestion.","Empty stomach (3–4 hours after food). Not late at night (keeps you awake). Stop if there is pain or dizziness. Not with heart disease, high blood pressure, vertigo, epilepsy, stroke, hernia or gastric ulcer; not in pregnancy."],
+ ["Mūrchhā","swooning breath",["Ujjāyī breath in while bending the head slightly back, eyes up to the eyebrow centre.","Hold, then breathe out and bring the head up."],"With long holds.","Deep inner calm before meditation.","Makes you light-headed: only with a teacher. Not with heart disease, high blood pressure, dizziness, brain conditions or hardened arteries."],
+ ["Sūrya bheda","right nostril breath",["Close the left nostril; breathe in and out through the right.","Later add a hold inside with the locks."],"Slow and deep.","Warming and energising; good for dullness.","Never after eating. Do not overdo it. Not with heart disease, high blood pressure, epilepsy, overactive thyroid, peptic ulcer, acidity or anxiety."]
+ ]});
+GUIDE.push({id:"mudra", part:"Mudrā", group:"Mudrā (gestures and attitudes)",
+ intro:"Mudrās are hand, eye, body and breath positions that turn the attention inward and direct energy. The hand mudrās are simple and safe; the others are more advanced. The book groups them as hand, head, body posture, lock and perineal mudrās.",
+ items:[
+ ["Jñāna / cin mudrā","gesture of knowledge / consciousness",["Index fingertip to the root of the thumb; other fingers relaxed.","Palms down on the knees = jñāna; palms up = cin."],"","Makes sitting poses for meditation steadier and calmer.",""],
+ ["Yoni mudrā","womb gesture",["Palms together; interlock the last three fingers, index tips touching pointing away, thumbs touching pointing up."],"","Balances energy and the two sides of the brain.",""],
+ ["Bhairava / Bhairavī mudrā","",["Right hand resting on the left in the lap, palms up (left on right = bhairavī)."],"","A resting hand position for meditation and prāṇāyāma.",""],
+ ["Hṛdaya mudrā","heart gesture",["Index to the root of the thumb; middle and ring fingertips to the thumb tip; little finger straight."],"","Directs energy to the heart; can help with emotional heaviness.",""],
+ ["Śāmbhavī mudrā","eyebrow centre gazing",["Sit still, look ahead, then raise the eyes to the eyebrow centre.","Hold only briefly; later coordinate with the breath."],"In raising the gaze, hold, out lowering.","Calms the mind and anger; builds concentration.","Do not hold long or strain the eyes."],
+ ["Nāsikāgra dṛṣṭi","nose-tip gazing",["Gaze at the tip of the nose, eyes open; close them when tired."],"Normal.","Calms anger and a disturbed mind; concentration.","Not with glaucoma; with eye disease or after eye surgery, only with guidance."],
+ ["Khecarī mudrā","tongue lock",["Fold the tongue back so its underside touches the roof of the mouth.","Combine with ujjāyī."],"Slow.","Used with many practices; calming.","Not with mouth ulcers."],
+ ["Kākī mudrā","crow's beak",["Gaze at the nose tip; purse the lips like a beak.","Breathe in through the lips, out through the nose."],"Slow.","Cooling and calming; helps digestion.","Not in polluted air or very cold weather."],
+ ["Bhujaṅginī mudrā","cobra breath",["Gulp air into the stomach (not the lungs), hold, then belch it out."],"","Tones the stomach; removes trapped wind.",""],
+ ["Bhūcarī mudrā","gazing into nothingness",["Hand flat under the nose; gaze at the tip of the little finger without blinking.","Remove the hand and keep gazing at that spot."],"","Concentration and memory; calms anger.","Eye cautions as nāsikāgra dṛṣṭi."],
+ ["Ākāśī mudrā","awareness of inner space",["Khecarī, ujjāyī and śāmbhavī together, head tilted back about 45°, arms locked."],"Ujjāyī.","Deep calm.","Not with high blood pressure, dizziness, brain disorders or epilepsy."],
+ ["Ṣaṇmukhī mudrā","closing the seven gates",["Close the ears with the thumbs, eyes with the index fingers, nostrils with the middle fingers, mouth with the ring and little fingers.","Breathe in, close the nostrils and listen inside; release to breathe out."],"With holds.","Withdraws the senses (pratyāhāra).","Avoid with depression."],
+ ["Unmanī mudrā","attitude of mindlessness",["Eyes open, hold the breath in.","Breathing out, let the attention move down the spine as the eyes slowly close."],"","Calms agitation; leads into meditation.","Eye cautions as above."],
+ ["Viparīta karaṇī mudrā","inverted attitude",["In the inverted pose, move the attention with the breath between navel and throat."],"Ujjāyī.","As the pose; balances the thyroid.","As upside-down poses; not with an enlarged thyroid."],
+ ["Pāśinī mudrā","folded attitude",["From the plough, bend the knees to the ears and wrap the arms around the legs."],"Slow.","Calms the nervous system.","As the plough and shoulder stand; not with spinal problems."],
+ ["Taḍāgī mudrā","barrelled abdomen",["Sit, legs straight, hold the big toes.","Breathe in, expand the abdomen fully, hold; breathe out and relax."],"","Releases tension in the diaphragm and pelvic floor.","Not in pregnancy, or with hernia or prolapse."],
+ ["Prāṇa mudrā","invocation of energy",["A slow breath raising the hands and attention from the navel to the chest, throat and head, then lowering.","Hands rise with the breath."],"Slow.","Strength, health and a sense of peace.",""],
+ ["Yoga mudrā","attitude of psychic union",["In lotus, hold the wrist behind; breathe in, then fold forward breathing out, moving the attention down the spine."],"Very slow.","Relieves anger and tension; prepares for meditation.","Not with sciatica, high blood pressure or serious abdominal problems."],
+ ["Maṇḍūkī mudrā","frog gesture",["Sit in bhadrāsana, gaze at the nose tip, about 5 minutes."],"Slow.","Calms the mind.","Eye cautions as above."],
+ ["Mahā mudrā","great attitude",["One heel at the perineum, other leg straight, hold its toe.","Breathe in, hold, with the root lock and eyebrow gazing; breathe out.","Usually taught with kriyā yoga."],"","Charges the system with energy before meditation.","Not with high blood pressure, heart disease or glaucoma."],
+ ["Mahā bheda mudrā","great separating attitude",["As mahā mudrā, but holding the breath out with all three locks."],"","Follows mahā mudrā.","As the locks; plus cervical problems, ulcers, colitis and hernia."],
+ ["Mahā vedha mudrā","great piercing attitude",["In lotus, breath held in, lift on the hands and gently drop the buttocks 3 times."],"","Strongly inward-turning.","Very gently, on a thick mat."],
+ ["Aśvinī mudrā","horse gesture",["Rhythmically contract and relax the anal muscles 10–20 times.","Later hold the contraction with the breath."],"","Strengthens the anal muscles; helps piles.","Heart disease or high blood pressure: no breath-holding."],
+ ["Vajrolī / sahajolī mudrā","urethral contraction",["Draw the urethra up, as if holding back urine; hold, release."],"","Tones the urinary and genital system.","Not with urethritis."]
+ ]});
+GUIDE.push({id:"bandha", part:"Bandha", group:"Bandha (locks)",
+ intro:"Locks hold energy in an area of the body. Learn each one separately before combining them. They are usually done with the breath held, so take the breath-holding cautions seriously.",
+ items:[
+ ["Jālandhara bandha","throat lock",["Sit, hands on the knees. Breathe in and hold.","Drop the chin to the chest, straighten the arms and lift the shoulders a little.","Release by raising the head, then breathe out."],"Done holding the breath in (or out).","Calms the mind; acts on the throat and the regulation of heart and breathing.","Not with cervical spondylosis, high pressure inside the skull, dizziness, high blood pressure or heart disease."],
+ ["Mūla bandha","root lock",["Sit with pressure at the perineum (siddhāsana).","Contract and release the pelvic floor rhythmically; then hold the contraction steadily.","Later combine with breath-holding."],"Normal at first.","Tones the pelvic organs; lifts depression; supports good health.","Learn with a teacher. It raises energy and can cause restlessness. Not during menstruation."],
+ ["Uḍḍīyāna bandha","abdominal lock",["Stand, feet apart. Breathe all the air out and hold it out.","Hands on the thighs, chin down; draw the abdomen in and up under the ribs.","Release, then breathe in. Later done sitting."],"Only with the breath held out.","Massages the abdomen; strengthens digestion; relieves sluggishness.","Not with colitis, ulcer, hernia, high blood pressure, heart disease, glaucoma or high pressure inside the skull, or in pregnancy. Empty stomach only."],
+ ["Mahā bandha","great lock",["Breathe out fully and hold.","Apply throat, then abdominal, then root lock; hold.","Release root, abdominal, throat; raise the head, then breathe in."],"Breath held out.","Combines all three locks; turns the mind inward before meditation.","Not with high or low blood pressure, heart disease, stroke, hernia, ulcer, recovery from abdominal illness, or in pregnancy."]
+ ]});
+GUIDE.push({id:"shatkarma", part:"Śatkarma", group:"Śatkarma (cleansing practices)",
+ intro:"Traditional practices that clean the body before prāṇāyāma and meditation. Neti and trāṭaka are simple and widely done at home. The others are powerful and must be learned in person from a qualified teacher. They are only described here, without instructions.",
+ items:[
+ ["Jala neti","nasal cleansing with water",["Use a neti pot with lukewarm water and about 1 teaspoon of salt per half litre.","Tilt the head and pour into one nostril so it flows out of the other; then the other side.","Dry the nose well afterwards: bend forward and breathe out through the nose, and do a few kapālabhāti breaths."],"Breathe through the mouth while pouring.","Clears mucus and pollution from the nose and sinuses; helps colds, allergies, eyes and throat.","Dry the nose thoroughly. If water reaches the throat, adjust the angle of the head. Not with ear infections, or when the nose is fully blocked by a cold or sinusitis. With chronic nosebleeds or if water will not pass, ask a teacher."],
+ ["Sūtra neti","nasal cleansing with thread or catheter",["A soft lubricated rubber catheter is passed gently through the nose and out of the mouth."],"","As jala neti; can help a slightly deviated septum.","Never use force. Learn from a teacher."],
+ ["Śaṅkhaprakṣālana","full digestive wash",["Salt water is drunk in stages, with a set of five āsanas, until the bowels run clear; followed by rest and a special rice and lentil meal."],"","A deep cleanse of the whole digestive tract.","Only at an ashram or with an experienced teacher, never alone."],
+ ["Vātasāra dhauti","air cleansing",["Air is gulped into the stomach through pursed lips and left to pass naturally."],"","Removes trapped wind.","Not after meals."],
+ ["Agnisāra kriyā","activating the digestive fire",["Breath held out, the abdomen is pumped in and out rapidly."],"Breath held out.","Strengthens digestion and the abdomen; lifts dullness.","Not with high blood pressure, heart disease, ulcers, overactive thyroid or chronic diarrhoea, or in pregnancy. In hot weather, follow with a cooling breath."],
+ ["Vaman dhauti (kuñjal)","stomach wash",["Salt water is drunk and brought back up."],"","Cleans the stomach; clears mucus.","Only with a teacher. Not with hernia, high blood pressure, heart disease, stroke, ulcer, diabetic eye disease, or in pregnancy."],
+ ["Vastra dhauti","cloth cleansing",["A strip of cloth is swallowed and drawn out."],"","Clears mucus from the throat and stomach.","Only with a teacher; many contra-indications."],
+ ["Nauli","abdominal churning",["The abdominal muscles are isolated and rolled from side to side, standing, with the breath held out."],"Breath held out.","Massages all the abdominal organs; strengthens digestion.","Learn from a teacher. Stop at any pain. Not with the abdominal-lock cautions."],
+ ["Basti","yogic enema",["Water is drawn into the colon using uḍḍīyāna and nauli, then expelled."],"","Cleans the colon.","Advanced; only with a teacher."],
+ ["Kapālabhāti (cleansing)","sinus cleansing",["Vyutkrama: salt water is sniffed in through the nose and let out through the mouth.","The air form is the same as kapālabhāti breathing."],"","Clears the sinuses.","Not with frequent nosebleeds."],
+ ["Trāṭaka","candle gazing",["Place a candle at eye level, an arm's length away.","Sit still and gaze at the flame without blinking for a minute or two.","Close the eyes and watch the after-image at the eyebrow centre. Repeat."],"Normal.","Clear eyes, steady nerves, better memory and concentration; good before meditation and sleep.","Not with glaucoma. With epilepsy, gaze at a black dot or another steady object instead of a flame. Never gaze at the sun. With eye problems such as short sight, ask a teacher."]
+ ]});
+
+(function(){
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  var toc=document.getElementById("toc"), out=document.getElementById("out"), last="", h="", t="";
+  GUIDE.forEach(function(g){
+    if(g.part!==last){ last=g.part; t+='<li class="part">'+esc(g.part)+'</li>'; h+='<h2>'+esc(g.part)+'</h2>'; }
+    t+='<li><a href="#'+g.id+'">'+esc(g.group)+'</a></li>';
+    h+='<section id="'+g.id+'" data-g><h3>'+esc(g.group)+'</h3>';
+    if(g.intro) h+='<p class="intro">'+esc(g.intro)+'</p>';
+    if(g.caution) h+='<p class="caution">'+esc(g.caution)+'</p>';
+    if(g.rules){ h+='<div class="rules">'; g.rules.forEach(function(r){ h+='<b>'+esc(r[0])+'</b><span>'+esc(r[1])+'</span>'; }); h+='</div>'; }
+    g.items.forEach(function(p){
+      h+='<div class="p"><h4>'+esc(p[0])+(p[1]?' <i>· '+esc(p[1])+'</i>':'')+'</h4>';
+      if(p[2]&&p[2].length){ h+='<ol>'; p[2].forEach(function(s){ h+='<li>'+esc(s)+'</li>'; }); h+='</ol>'; }
+      if(p[3]) h+='<p class="l"><b>Breath</b> '+esc(p[3])+'</p>';
+      if(p[4]) h+='<p class="l"><b>Helps</b> '+esc(p[4])+'</p>';
+      if(p[5]) h+='<p class="l c"><b>Care</b> '+esc(p[5])+'</p>';
+      h+='</div>';
+    });
+    h+='<textarea data-k="'+g.id+'" aria-label="My notes: '+esc(g.group)+'" placeholder="My notes"></textarea></section>';
+  });
+  toc.innerHTML=t; out.innerHTML=h;
+  document.querySelectorAll("textarea[data-k]").forEach(function(a){
+    var k="apmb-notes-"+a.getAttribute("data-k");
+    try{ a.value=localStorage.getItem(k)||""; }catch(e){}
+    a.addEventListener("input",function(){ try{ localStorage.setItem(k,a.value); }catch(e){} });
+  });
+  function norm(s){ return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""); }
+  var q=document.getElementById("q");
+  q.addEventListener("input",function(){
+    var v=norm(q.value.trim());
+    document.querySelectorAll("section[data-g]").forEach(function(sec){
+      var any=false;
+      sec.querySelectorAll(".p").forEach(function(p){ var m=!v||norm(p.textContent).indexOf(v)>-1; p.classList.toggle("hide",!m); if(m) any=true; });
+      var head=norm(sec.querySelector("h3").textContent).indexOf(v)>-1;
+      if(v&&head){ sec.querySelectorAll(".p").forEach(function(p){p.classList.remove("hide");}); any=true; }
+      sec.classList.toggle("hide", !!v && !any && !(sec.querySelector(".rules")&&head));
+    });
+    document.querySelectorAll("main > #out > h2").forEach(function(h2){ h2.classList.toggle("hide", !!v); });
+  });
+})();
+</script>
+</body>
+</html>

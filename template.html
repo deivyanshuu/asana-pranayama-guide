@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Āsana, Prāṇāyāma, Mudrā, Bandha: practice notes</title>
+<meta name="claude:search" content="Study notes on yoga practices: about 250 āsanas, prāṇāyāma breathing techniques, mudrās, bandhas and cleansing practices, each with short steps, breathing, benefits and cautions. A searchable single-page handbook with a contents list and personal note boxes, set in a plain book-like style.">
+<style>
+:root{--bg:#fbfaf7;--fg:#22211e;--muted:#6b675f;--line:#e3dfd6;--accent:#7a4b1d;--care:#9b3324;--box:#f3f0e9}
+@media (prefers-color-scheme:dark){:root{--bg:#171614;--fg:#e8e4dc;--muted:#a19b90;--line:#34312c;--accent:#d9a066;--care:#e0806f;--box:#211f1c}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Georgia,"Noto Serif","Times New Roman",serif}
+main{max-width:760px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 18px}
+.note{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding:2px 0 2px 12px;margin:0 0 22px}
+#q{width:100%;font:inherit;padding:9px 11px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);margin:4px 0 18px}
+nav ul{margin:0 0 28px;padding:0;list-style:none;columns:2;column-gap:28px;font-size:.95rem}
+nav li{break-inside:avoid;margin:2px 0}
+nav .part{font-weight:bold;color:var(--muted);font-size:.85rem;margin-top:8px}
+a{color:var(--accent)}
+h2{font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:46px 0 4px;border-top:1px solid var(--line);padding-top:16px}
+h3{font-size:1.3rem;margin:8px 0 6px}
+.intro{margin:0 0 10px}
+.caution{color:var(--care);margin:0 0 12px;font-size:.95rem}
+.rules{display:grid;grid-template-columns:7.5em 1fr;gap:4px 14px;margin:10px 0 6px;font-size:.95rem}
+.rules b{color:var(--muted);font-weight:normal}
+.p{padding:14px 0;border-bottom:1px solid var(--line)}
+.p:last-of-type{border-bottom:0}
+.p h4{margin:0 0 4px;font-size:1.08rem}
+.p h4 i{font-weight:normal;color:var(--muted)}
+.p ol{margin:4px 0 6px;padding-left:1.3em}
+.p ol li{margin:1px 0}
+.p .l{margin:2px 0;font-size:.95rem}
+.p .l b{font-weight:normal;color:var(--muted);display:inline-block;min-width:4.2em}
+.p .l.c{color:var(--care)}
+.p .l.c b{color:var(--care)}
+textarea{width:100%;min-height:110px;font:inherit;font-size:.95rem;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--box);color:var(--fg);margin:14px 0 0;resize:vertical}
+.hide{display:none}
+footer{margin-top:50px;font-size:.88rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:560px){nav ul{columns:1}.rules{grid-template-columns:6em 1fr}}
+@media print{#q,textarea,nav{display:none}.p{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<h1>Āsana, Prāṇāyāma, Mudrā, Bandha</h1>
+<p class="sub">Practice notes on the classic yoga manual by Swami Satyananda Saraswati (Bihar School of Yoga).</p>
+<p class="note">These are short study notes in my own words, not the book itself. For full instructions, illustrations and the theory, use the book. Learn from a qualified teacher where it says so, and see a doctor first if you have a health condition. Notes you type in the boxes are saved only in this browser.</p>
+<input id="q" type="search" placeholder="Search a practice, e.g. cobra, bhrāmarī, back pain" aria-label="Search practices">
+<nav><ul id="toc"></ul></nav>
+<div id="out"></div>
+<footer>Source: <i>Asana Pranayama Mudra Bandha</i>, Swami Satyananda Saraswati, Yoga Publications Trust, Munger, 4th revised edition 2008. The section on the chakras and subtle body is not covered here.</footer>
+</main>
+<script>
+/*DATA*/
+(function(){
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  var toc=document.getElementById("toc"), out=document.getElementById("out"), last="", h="", t="";
+  GUIDE.forEach(function(g){
+    if(g.part!==last){ last=g.part; t+='<li class="part">'+esc(g.part)+'</li>'; h+='<h2>'+esc(g.part)+'</h2>'; }
+    t+='<li><a href="#'+g.id+'">'+esc(g.group)+'</a></li>';
+    h+='<section id="'+g.id+'" data-g><h3>'+esc(g.group)+'</h3>';
+    if(g.intro) h+='<p class="intro">'+esc(g.intro)+'</p>';
+    if(g.caution) h+='<p class="caution">'+esc(g.caution)+'</p>';
+    if(g.rules){ h+='<div class="rules">'; g.rules.forEach(function(r){ h+='<b>'+esc(r[0])+'</b><span>'+esc(r[1])+'</span>'; }); h+='</div>'; }
+    g.items.forEach(function(p){
+      h+='<div class="p"><h4>'+esc(p[0])+(p[1]?' <i>· '+esc(p[1])+'</i>':'')+'</h4>';
+      if(p[2]&&p[2].length){ h+='<ol>'; p[2].forEach(function(s){ h+='<li>'+esc(s)+'</li>'; }); h+='</ol>'; }
+      if(p[3]) h+='<p class="l"><b>Breath</b> '+esc(p[3])+'</p>';
+      if(p[4]) h+='<p class="l"><b>Helps</b> '+esc(p[4])+'</p>';
+      if(p[5]) h+='<p class="l c"><b>Care</b> '+esc(p[5])+'</p>';
+      h+='</div>';
+    });
+    h+='<textarea data-k="'+g.id+'" aria-label="My notes: '+esc(g.group)+'" placeholder="My notes"></textarea></section>';
+  });
+  toc.innerHTML=t; out.innerHTML=h;
+  document.querySelectorAll("textarea[data-k]").forEach(function(a){
+    var k="apmb-notes-"+a.getAttribute("data-k");
+    try{ a.value=localStorage.getItem(k)||""; }catch(e){}
+    a.addEventListener("input",function(){ try{ localStorage.setItem(k,a.value); }catch(e){} });
+  });
+  function norm(s){ return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""); }
+  var q=document.getElementById("q");
+  q.addEventListener("input",function(){
+    var v=norm(q.value.trim());
+    document.querySelectorAll("section[data-g]").forEach(function(sec){
+      var any=false;
+      sec.querySelectorAll(".p").forEach(function(p){ var m=!v||norm(p.textContent).indexOf(v)>-1; p.classList.toggle("hide",!m); if(m) any=true; });
+      var head=norm(sec.querySelector("h3").textContent).indexOf(v)>-1;
+      if(v&&head){ sec.querySelectorAll(".p").forEach(function(p){p.classList.remove("hide");}); any=true; }
+      sec.classList.toggle("hide", !!v && !any && !(sec.querySelector(".rules")&&head));
+    });
+    document.querySelectorAll("main > #out > h2").forEach(function(h2){ h2.classList.toggle("hide", !!v); });
+  });
+})();
+</script>
+</body>
+</html>
